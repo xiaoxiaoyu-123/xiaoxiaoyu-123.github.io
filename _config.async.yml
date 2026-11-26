@@ -5,9 +5,8 @@
 #   1.2 如果元素对象是递归嵌套的 可以用空数组标识 {{"xx:标题":"xx","ff:标题":[]}} , ff 字段结构表示和 本身一致
 # 2. 枚举属性声明格式 eg:  <[enum,enum]>
 # 3. 编辑器中属性名称标注, 只需在属性字段后 添加注释
-# 4. 需要跳过当前属性, 只需要在注释上 添加两个 ## 
+# 4. 需要跳过当前属性, 只需要在注释上 添加两个 ##
 # 5. 字段默认没值时, 则必须在后面添加 备注信息
-
 
 # Open Graph protocol | OG 协议
 open_graph: true # 启用
@@ -17,7 +16,7 @@ user:
   name: 每天都很困😴 # Nickname | 昵称
   first_name: 每天都很困 # 名
   last_name: # 姓
-  email: 2933652936@qq.com # email | 电子邮箱
+  email: xiaoxiaoqwq123@163.com # email | 电子邮箱
   domain: xiaoxiaoyu-123.github.io # Domain | 站点域名
   avatar: /img/tx01.jpg # Avatar | 站点头像
   describe: 一条潜水的🐟儿，记录技术学习与生活碎碎念。 # Describe | 网站简介
@@ -87,7 +86,7 @@ icons:
   double_arrows: fas fa-angle-double-down # Code highlight fold icon | 代码块折叠图标
   copy: fas fa-copy # Code copy icon | 代码块复制图标
 
-# Top navigation menu | 导航栏  
+# Top navigation menu | 导航栏
 top_bars: # <object[]> {{"title:标题":"","url:地址":"","noswup:不使用 Pjax":false,"children:子菜单":[]}}
   - title: 首页
     url: /
@@ -152,7 +151,7 @@ about:
   insert: none #  插入规则  <[before,after,none]>
   title: 你好，我是每天都很困😴 # 标题
   introduction: 一名前端学习者，热爱技术、骑行和写作。这里记录我的技术学习、项目实战和生活碎碎念，希望这些文字对你也有所帮助。 # 个人简单描述
-  blog: <ul class="trm-list"><li>程序：Hexo </li><li>主题：Hexo-theme-async </li></ul>  # 博客信息 
+  blog: <ul class="trm-list"><li>程序：Hexo </li><li>主题：Hexo-theme-async </li></ul> # 博客信息
   privacy: 本网站不会追踪访客行为，且不要求访客提供任何敏感信息（比如真实姓名、身份证号码、手机号等），因而也不存在任何隐私泄漏问题。访客参与评论，必须遵守法律法规和基本道德规范，文明礼貌。严禁发布任何有关淫秽、反动、暴力、博彩、恐吓、低俗的内容或违法信息，在尊重言论自由的同时请保持和平与理性。请勿对他人采取不友好的评论或其它过激行为。 # 隐私权说明
 
 # Footer settings | 页脚
@@ -182,7 +181,7 @@ footer:
 # You can show or hide reward in a specific page throuth `reward: true | false` in Front Matter.
 # Reward (Donate) | 打赏
 reward:
-  enable: false  # 启用
+  enable: false # 启用
   comment: reward.comment # 打赏按钮下显示文字
   url: # 打赏链接
   methods: # 打赏二维码图片列表 <object[]> {{"name:名称":"","path:图片地址":""}}

@@ -7,7 +7,7 @@ date: 2025-10-11 00:13:24
 
 - **站点名称**：小🐟博客
 - **站点地址**：https://xiaoxiaoyu-123.github.io
-- **联系邮箱**：2933652936@qq.com
+- **联系邮箱**：xiaoxiaoqwq123@163.com
 
 ## 🔗 我的友链
 
@@ -26,7 +26,6 @@ date: 2025-10-11 00:13:24
   </a>
 </div>
 
-> 💬 想交换友链？按照上面的格式在评论区留言即可～
 
 <style>
 .flink-list { display: flex; flex-direction: column; gap: 12px; margin: 16px 0; }
